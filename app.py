@@ -13,7 +13,8 @@ st.markdown("""<style>
 .block-container {padding-top:3rem;}
 </style>""",unsafe_allow_html=True)
 st.sidebar.markdown("### ◈ StockSense AI")
-st.caption("Created by Aakarshit Arora")('◈ StockSense AI')
+st.title("◈ StockSense AI")
+st.caption("Created by Aakarshit Arora")
 st.caption('FINANCIAL INTELLIGENCE / Historical analytics & machine learning research')
 companies={'Reliance Industries':'RELIANCE.NS','TCS':'TCS.NS','Infosys':'INFY.NS','HDFC Bank':'HDFCBANK.NS','ITC':'ITC.NS','Bharti Airtel':'BHARTIARTL.NS'}
 company=st.sidebar.selectbox('Company',list(companies))
